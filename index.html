@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafePoland — Legal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f2f2f7;
+            color: #1c1c1e;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #4A5D23;
+            color: white;
+            padding: 32px 16px 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 80px;
+            height: 80px;
+            border-radius: 18px;
+            margin-bottom: 12px;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .controls {
+            background: white;
+            border-bottom: 1px solid #c6c6c8;
+            padding: 12px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .lang-switcher {
+            display: flex;
+            gap: 4px;
+        }
+
+        .lang-btn {
+            border: 2px solid #4A5D23;
+            background: white;
+            color: #4A5D23;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .lang-btn.active, .lang-btn:hover {
+            background: #4A5D23;
+            color: white;
+        }
+
+        .section-nav {
+            display: flex;
+            gap: 8px;
+            margin-left: 12px;
+        }
+
+        .section-nav a {
+            text-decoration: none;
+            color: white;
+            background: #4A5D23;
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.82rem;
+            transition: background 0.2s;
+        }
+
+        .section-nav a:hover {
+            background: #6B7F3A;
+        }
+
+        main {
+            max-width: 720px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        section h2 {
+            color: #4A5D23;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #4A5D23;
+        }
+
+        section h3 {
+            color: #3A4A1C;
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-top: 16px;
+            margin-bottom: 8px;
+        }
+
+        section p, section ul {
+            color: #3c3c43;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+
+        section ul {
+            padding-left: 20px;
+        }
+
+        section li {
+            margin-bottom: 6px;
+        }
+
+        .warning {
+            background: #fff3e0;
+            border-left: 4px solid #D32F2F;
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 12px 0;
+            font-weight: 600;
+            color: #B71C1C;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            color: #6B7F3A;
+            font-size: 0.8rem;
+        }
+
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+
+        @media (max-width: 500px) {
+            .controls { flex-direction: column; }
+            .section-nav { margin-left: 0; }
+            .lang-switcher { flex-wrap: wrap; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="AppIcon.png" alt="SafePoland Logo">
+    <h1>SafePoland</h1>
+</header>
+
+<div class="controls">
+    <div class="lang-switcher">
+        <button class="lang-btn active" onclick="switchLang('en')">English</button>
+        <button class="lang-btn" onclick="switchLang('pl')">Polski</button>
+        <button class="lang-btn" onclick="switchLang('fr')">Français</button>
+        <button class="lang-btn" onclick="switchLang('es')">Español</button>
+        <button class="lang-btn" onclick="switchLang('uk')">Українська</button>
+    </div>
+    <div class="section-nav">
+        <a href="#privacy-policy" onclick="event.preventDefault(); document.getElementById('privacy-policy').scrollIntoView({behavior:'smooth'});">Privacy Policy</a>
+        <a href="#terms-of-service" onclick="event.preventDefault(); document.getElementById('terms-of-service').scrollIntoView({behavior:'smooth'});">Terms of Service</a>
+    </div>
+</div>
+
+<main>
+
+<!-- ======================== PRIVACY POLICY ======================== -->
+<section id="privacy-policy">
+
+<!-- EN -->
+<div class="lang-content active" data-lang="en">
+    <h2>Privacy Policy</h2>
+
+    <h3>1. Data Controller</h3>
+    <p>This Privacy Policy applies to the SafePoland iOS app published by an independent developer. Contact: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>2. Data We Do NOT Collect</h3>
+    <p>SafePoland does not collect any personal data. The app does not collect: identifying information, location data, device identifiers, usage analytics, camera or microphone data, or any data transmitted to external servers. The Developer operates no servers. No data leaves your device.</p>
+
+    <h3>3. Data Stored Locally on Your Device</h3>
+    <p>The app stores three items locally in iOS UserDefaults only:</p>
+    <ul>
+        <li><strong>Language preference</strong> — your chosen interface language.</li>
+        <li><strong>Onboarding status</strong> — whether you completed the welcome screen.</li>
+        <li><strong>Checklist states</strong> — approximately 20 checked/unchecked values.</li>
+    </ul>
+    <p>All data is deleted when you uninstall the app.</p>
+
+    <h3>4. Emergency Call Functionality</h3>
+    <p>When you tap an emergency number, the app passes it to the iOS Phone app via <code>tel://</code>. The Developer does not record or store any information about calls made.</p>
+
+    <h3>5. Apple as Independent Data Controller</h3>
+    <p>Apple may collect crash reports and aggregated analytics independently, under Apple's own Privacy Policy (apple.com/privacy). The Developer has no access to personal user data through these mechanisms.</p>
+
+    <h3>6. Children's Privacy</h3>
+    <p>The app does not knowingly collect personal data from any user of any age, including children under 13 (COPPA) or under 16 (GDPR Article 8).</p>
+
+    <h3>7. Your GDPR Rights</h3>
+    <p>You have rights of access, rectification, erasure, restriction, portability, and objection under GDPR. Since no personal data is collected, these rights have limited practical application. The only stored data (Section 3) can be deleted by uninstalling the app.</p>
+    <p>Contact for GDPR inquiries: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>8. Changes to This Policy</h3>
+    <p>Updates will be communicated through App Store release notes. Continued use after changes constitutes acceptance.</p>
+
+    <h3>9. Contact</h3>
+    <p>SafePoland — Independent Developer<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- PL -->
+<div class="lang-content" data-lang="pl">
+    <h2>Polityka Prywatności</h2>
+
+    <h3>1. Administrator Danych</h3>
+    <p>Niniejsza Polityka Prywatności dotyczy aplikacji SafePoland na iOS, wydanej przez niezależnego dewelopera. Kontakt: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>2. Dane, Których NIE Zbieramy</h3>
+    <p>SafePoland nie zbiera żadnych danych osobowych. Aplikacja nie zbiera: danych identyfikacyjnych, danych lokalizacyjnych, identyfikatorów urządzenia, statystyk użytkowania, dostępu do kamery ani mikrofonu, ani żadnych danych wysyłanych na zewnętrzne serwery. Wydawca nie posiada własnych serwerów. Żadne dane nie opuszczają Twojego urządzenia.</p>
+
+    <h3>3. Dane Przechowywane Lokalnie</h3>
+    <p>Aplikacja przechowuje lokalnie w UserDefaults iOS trzy rodzaje danych:</p>
+    <ul>
+        <li><strong>Preferencja językowa</strong> — wybrany język interfejsu.</li>
+        <li><strong>Status onboardingu</strong> — czy ukończyłeś ekran powitalny.</li>
+        <li><strong>Stany checklisty</strong> — około 20 wartości zaznaczone/niezaznaczone.</li>
+    </ul>
+    <p>Wszystkie dane są usuwane po odinstalowaniu aplikacji.</p>
+
+    <h3>4. Połączenia z Numerami Alarmowymi</h3>
+    <p>Po dotknięciu numeru alarmowego aplikacja przekazuje go do aplikacji Telefon iOS przez protokół <code>tel://</code>. Wydawca nie rejestruje ani nie przechowuje żadnych informacji o wykonanych połączeniach.</p>
+
+    <h3>5. Apple jako Niezależny Administrator</h3>
+    <p>Apple może gromadzić raporty o awariach i zagregowane statystyki niezależnie, zgodnie z własną Polityką Prywatności Apple (apple.com/pl/privacy). Wydawca nie ma dostępu do danych osobowych użytkowników za pośrednictwem tych mechanizmów.</p>
+
+    <h3>6. Prywatność Dzieci</h3>
+    <p>Aplikacja nie zbiera świadomie danych osobowych od żadnego użytkownika, w tym od dzieci poniżej 13. roku życia (COPPA) ani poniżej 16. roku życia (art. 8 RODO).</p>
+
+    <h3>7. Twoje Prawa wynikające z RODO</h3>
+    <p>Przysługują Ci prawa dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia i sprzeciwu na podstawie RODO. Ponieważ nie są zbierane żadne dane osobowe, prawa te mają ograniczone zastosowanie praktyczne. Dane lokalne (sekcja 3) możesz usunąć, odinstalowując aplikację.</p>
+    <p>Kontakt w sprawie RODO: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>8. Zmiany Polityki</h3>
+    <p>Aktualizacje będą komunikowane przez notki aktualizacji w App Store. Dalsze korzystanie z aplikacji po zmianach oznacza ich akceptację.</p>
+
+    <h3>9. Kontakt</h3>
+    <p>SafePoland — Niezależny Deweloper<br>
+    E-mail: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- FR -->
+<div class="lang-content" data-lang="fr">
+    <h2>Politique de Confidentialité</h2>
+
+    <h3>1. Responsable du traitement</h3>
+    <p>Cette politique de confidentialité s'applique à l'application SafePoland iOS publiée par un développeur indépendant. Contact: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>2. Données que nous ne collectons PAS</h3>
+    <p>SafePoland ne collecte aucune donnée personnelle. L'application ne collecte pas: données d'identification, données de localisation, identifiants d'appareil, analyses d'utilisation, accès à la caméra ou au microphone, ni aucune donnée transmise à des serveurs externes. Aucune donnée ne quitte votre appareil.</p>
+
+    <h3>3. Données stockées localement</h3>
+    <p>L'application stocke localement dans UserDefaults iOS:</p>
+    <ul>
+        <li><strong>Préférence de langue.</strong></li>
+        <li><strong>Statut d'intégration.</strong></li>
+        <li><strong>États des listes de contrôle</strong> (environ 20 valeurs).</li>
+    </ul>
+    <p>Toutes les données sont supprimées lors de la désinstallation.</p>
+
+    <h3>4. Appels d'urgence</h3>
+    <p>Lorsque vous appuyez sur un numéro d'urgence, l'application le transmet à l'application Téléphone iOS via <code>tel://</code>. Le Développeur ne stocke aucune information sur les appels effectués.</p>
+
+    <h3>5. Apple en tant que responsable indépendant</h3>
+    <p>Apple peut collecter des rapports de plantage et des analyses agrégées indépendamment, conformément à sa propre politique de confidentialité (apple.com/fr/privacy).</p>
+
+    <h3>6. Confidentialité des enfants</h3>
+    <p>L'application ne collecte pas sciemment de données personnelles auprès d'utilisateurs de tout âge, y compris les enfants de moins de 13 ans (COPPA) ou de moins de 16 ans (RGPD article 8).</p>
+
+    <h3>7. Vos droits RGPD</h3>
+    <p>Vous disposez de droits d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition. Contact: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>8. Modifications</h3>
+    <p>Les mises à jour seront communiquées via les notes de version de l'App Store.</p>
+
+    <h3>9. Contact</h3>
+    <p>SafePoland — Développeur indépendant<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- ES -->
+<div class="lang-content" data-lang="es">
+    <h2>Política de Privacidad</h2>
+
+    <h3>1. Responsable del tratamiento</h3>
+    <p>Esta Política de Privacidad se aplica a la aplicación SafePoland iOS publicada por un desarrollador independiente. Contacto: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>2. Datos que NO recopilamos</h3>
+    <p>SafePoland no recopila ningún dato personal. La aplicación no recopila: datos de identificación, datos de ubicación, identificadores de dispositivo, análisis de uso, acceso a cámara o micrófono, ni datos transmitidos a servidores externos. Ningún dato sale de tu dispositivo.</p>
+
+    <h3>3. Datos almacenados localmente</h3>
+    <p>La aplicación almacena localmente en UserDefaults de iOS:</p>
+    <ul>
+        <li><strong>Preferencia de idioma.</strong></li>
+        <li><strong>Estado del proceso de incorporación.</strong></li>
+        <li><strong>Estados de la lista de verificación</strong> (aproximadamente 20 valores).</li>
+    </ul>
+    <p>Todos los datos se eliminan al desinstalar la aplicación.</p>
+
+    <h3>4. Llamadas de emergencia</h3>
+    <p>Al pulsar un número de emergencia, la aplicación lo pasa a la aplicación Teléfono de iOS mediante <code>tel://</code>. El Desarrollador no registra información sobre las llamadas realizadas.</p>
+
+    <h3>5. Apple como responsable independiente</h3>
+    <p>Apple puede recopilar informes de fallos y análisis agregados de forma independiente, según su propia política de privacidad (apple.com/es/privacy).</p>
+
+    <h3>6. Privacidad de menores</h3>
+    <p>La aplicación no recopila conscientemente datos personales de ningún usuario, incluidos menores de 13 años (COPPA) o de 16 años (RGPD artículo 8).</p>
+
+    <h3>7. Tus derechos RGPD</h3>
+    <p>Tienes derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición. Contacto: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>8. Cambios</h3>
+    <p>Las actualizaciones se comunicarán a través de las notas de versión de la App Store.</p>
+
+    <h3>9. Contacto</h3>
+    <p>SafePoland — Desarrollador independiente<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- UK -->
+<div class="lang-content" data-lang="uk">
+    <h2>Політика Конфіденційності</h2>
+
+    <h3>1. Контролер даних</h3>
+    <p>Ця Політика конфіденційності стосується застосунку SafePoland для iOS, виданого незалежним розробником. Контакт: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>2. Дані, які ми НЕ збираємо</h3>
+    <p>SafePoland не збирає жодних персональних даних. Застосунок не збирає: ідентифікаційні дані, дані геолокації, ідентифікатори пристрою, аналітику використання, доступ до камери чи мікрофона, а також будь-які дані, що передаються на зовнішні сервери. Жодні дані не виходять за межі вашого пристрою.</p>
+
+    <h3>3. Дані, що зберігаються локально</h3>
+    <p>Застосунок зберігає локально в UserDefaults iOS:</p>
+    <ul>
+        <li><strong>Мовні налаштування.</strong></li>
+        <li><strong>Статус онбордингу.</strong></li>
+        <li><strong>Стани чеклістів</strong> (близько 20 значень).</li>
+    </ul>
+    <p>Усі дані видаляються при видаленні застосунку.</p>
+
+    <h3>4. Дзвінки на номери екстреної допомоги</h3>
+    <p>Натискаючи номер екстреної служби, застосунок передає його до системного застосунку Телефон через <code>tel://</code>. Розробник не реєструє інформацію про здійснені дзвінки.</p>
+
+    <h3>5. Apple як незалежний контролер</h3>
+    <p>Apple може збирати звіти про збої та агреговану аналітику незалежно, відповідно до власної Політики конфіденційності Apple.</p>
+
+    <h3>6. Конфіденційність дітей</h3>
+    <p>Застосунок свідомо не збирає персональні дані жодного користувача, включаючи дітей до 13 років (COPPA) або до 16 років (стаття 8 GDPR).</p>
+
+    <h3>7. Ваші права відповідно до GDPR</h3>
+    <p>Ви маєте права на доступ, виправлення, видалення, обмеження, перенесення та заперечення. Контакт: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>8. Зміни</h3>
+    <p>Оновлення повідомлятимуться через нотатки до оновлень в App Store.</p>
+
+    <h3>9. Контакт</h3>
+    <p>SafePoland — Незалежний розробник<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+</section>
+
+<!-- ======================== TERMS OF SERVICE ======================== -->
+<section id="terms-of-service">
+
+<!-- EN -->
+<div class="lang-content active" data-lang="en">
+    <h2>Terms of Service</h2>
+
+    <h3>1. Acceptance of Terms</h3>
+    <p>By downloading or launching SafePoland, you accept these Terms in full. If you do not accept them, please delete the application.</p>
+
+    <h3>2. About the Application</h3>
+    <p>SafePoland is a free iOS application by an independent developer providing civil preparedness information, first aid instructions, and emergency contact numbers for Poland. It contains no in-app purchases or subscriptions.</p>
+
+    <h3>3. Important Safety Disclaimer</h3>
+    <div class="warning">FOR INFORMATIONAL PURPOSES ONLY</div>
+    <p>All content, including first aid instructions and emergency procedures, is for general information only. It does not constitute medical advice or a substitute for professional training.</p>
+    <p><strong>In any emergency — call 112 immediately. Do not delay calling for help to consult this app.</strong></p>
+
+    <h3>4. Accuracy of Information</h3>
+    <p>Content was accurate at the publication date of each app version. Emergency numbers and procedures may change over time. The Developer has no obligation to update content on any particular schedule. Always verify critical information through official government sources.</p>
+
+    <h3>5. Intellectual Property</h3>
+    <p>All content is the intellectual property of the Developer or its licensors. First aid content is based on the Polish government Safety Guide (Poradnik Bezpieczeństwa), a publicly available government document. Use of the app does not transfer any IP rights to you.</p>
+
+    <h3>6. Limitation of Liability</h3>
+    <p>To the maximum extent permitted by applicable law, the Developer is not liable for any harm, injury, death, or loss resulting from reliance on information in this app. This does not exclude statutory consumer rights or liability for intentional misconduct.</p>
+
+    <h3>7. Apple as Third-Party Beneficiary</h3>
+    <p>You and the Developer acknowledge that Apple Inc. and its subsidiaries are third-party beneficiaries of these Terms, and upon your acceptance, Apple has the right to enforce these Terms against you as a third-party beneficiary.</p>
+
+    <h3>8. Maintenance and Support</h3>
+    <p>The Developer is solely responsible for app maintenance and support. Apple has no obligation to provide maintenance or support services. Contact: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>9. Governing Law</h3>
+    <p>These Terms are governed by Polish law and EU Digital Services Act (Regulation 2022/2065). EU consumers retain mandatory rights under their country of residence's laws. EU ODR platform: ec.europa.eu/consumers/odr</p>
+
+    <h3>10. Contact</h3>
+    <p>SafePoland — Independent Developer<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- PL -->
+<div class="lang-content" data-lang="pl">
+    <h2>Warunki Korzystania</h2>
+
+    <h3>1. Akceptacja Warunków</h3>
+    <p>Pobierając lub uruchamiając SafePoland, akceptujesz niniejszy Regulamin w całości. Jeśli go nie akceptujesz, usuń aplikację z urządzenia.</p>
+
+    <h3>2. O Aplikacji</h3>
+    <p>SafePoland to bezpłatna aplikacja na iOS wydana przez niezależnego dewelopera, dostarczająca informacji z zakresu bezpieczeństwa cywilnego, instrukcji pierwszej pomocy i numerów alarmowych w Polsce. Nie zawiera zakupów w aplikacji ani subskrypcji.</p>
+
+    <h3>3. Ważne Zastrzeżenie Bezpieczeństwa</h3>
+    <div class="warning">WYŁĄCZNIE DO CELÓW INFORMACYJNYCH</div>
+    <p>Wszelkie treści, w tym instrukcje pierwszej pomocy i procedury postępowania, mają charakter wyłącznie informacyjny. Nie stanowią porady medycznej ani substytutu profesjonalnego szkolenia.</p>
+    <p><strong>W każdej sytuacji awaryjnej — zadzwoń natychmiast pod 112. Nie odkładaj wezwania pomocy, by zaglądać do aplikacji.</strong></p>
+
+    <h3>4. Dokładność Informacji</h3>
+    <p>Treści były aktualne na dzień publikacji danej wersji aplikacji. Numery alarmowe i procedury mogą z czasem ulec zmianie. Wydawca nie ma obowiązku aktualizowania treści w określonych terminach. Zawsze weryfikuj kluczowe informacje w oficjalnych źródłach rządowych.</p>
+
+    <h3>5. Własność Intelektualna</h3>
+    <p>Wszystkie treści stanowią własność intelektualną Wydawcy lub jej licencjodawców. Treści dotyczące pierwszej pomocy oparto na rządowym Poradniku Bezpieczeństwa Rzeczypospolitej Polskiej — publicznie dostępnym dokumencie rządowym. Korzystanie z aplikacji nie przenosi żadnych praw własności intelektualnej.</p>
+
+    <h3>6. Ograniczenie Odpowiedzialności</h3>
+    <p>W maksymalnym zakresie dopuszczalnym przez prawo Wydawca nie ponosi odpowiedzialności za szkody, urazy, śmierć ani straty wynikłe z polegania na informacjach w aplikacji. Nie wyłącza to ustawowych praw konsumentów ani odpowiedzialności za umyślne działanie.</p>
+
+    <h3>7. Apple jako Osoba Trzecia będąca Beneficjentem</h3>
+    <p>Użytkownik i Wydawca potwierdzają, że Apple Inc. i jej spółki zależne są osobami trzecimi będącymi beneficjentami niniejszego Regulaminu i mają prawo do jego egzekwowania.</p>
+
+    <h3>8. Obsługa Techniczna</h3>
+    <p>Wydawca ponosi wyłączną odpowiedzialność za obsługę techniczną aplikacji. Apple nie jest zobowiązana do świadczenia żadnych usług wsparcia. Kontakt: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>9. Prawo Właściwe</h3>
+    <p>Regulamin podlega prawu polskiemu i Rozporządzeniu UE 2022/2065. Konsumenci z UE zachowują obligatoryjne prawa ochrony konsumentów. Platforma ODR: ec.europa.eu/consumers/odr</p>
+
+    <h3>10. Kontakt</h3>
+    <p>SafePoland — Niezależny Deweloper<br>
+    E-mail: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- FR -->
+<div class="lang-content" data-lang="fr">
+    <h2>Conditions d'Utilisation</h2>
+
+    <h3>1. Acceptation des conditions</h3>
+    <p>En téléchargeant ou en lançant SafePoland, vous acceptez ces conditions dans leur intégralité. Sinon, veuillez supprimer l'application.</p>
+
+    <h3>2. À propos de l'application</h3>
+    <p>SafePoland est une application iOS gratuite d'un développeur indépendant fournissant des informations de préparation civile, des instructions de premiers secours et des numéros d'urgence pour la Pologne.</p>
+
+    <h3>3. Avertissement de sécurité important</h3>
+    <div class="warning">À TITRE INFORMATIF UNIQUEMENT</div>
+    <p>Tout le contenu est fourni à titre informatif uniquement. Il ne constitue pas un avis médical.</p>
+    <p><strong>En cas d'urgence — appelez le 112 immédiatement.</strong></p>
+
+    <h3>4. Exactitude des informations</h3>
+    <p>Le contenu était exact à la date de publication. Les numéros d'urgence et procédures peuvent changer. Vérifiez toujours les informations critiques auprès de sources officielles.</p>
+
+    <h3>5. Propriété intellectuelle</h3>
+    <p>Tout le contenu est la propriété intellectuelle du Développeur. Le contenu de premiers secours est basé sur le Guide de sécurité du gouvernement polonais.</p>
+
+    <h3>6. Limitation de responsabilité</h3>
+    <p>Dans la mesure maximale permise par la loi, le Développeur n'est pas responsable des dommages résultant de l'utilisation de l'application.</p>
+
+    <h3>7. Apple en tant que tiers bénéficiaire</h3>
+    <p>Vous et le Développeur reconnaissez qu'Apple Inc. est un tiers bénéficiaire de ces conditions et a le droit de les faire respecter.</p>
+
+    <h3>8. Support</h3>
+    <p>Le Développeur est seul responsable du support. Apple n'a aucune obligation de support. Contact: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>9. Droit applicable</h3>
+    <p>Ces conditions sont régies par le droit polonais et le DSA (Règlement UE 2022/2065). Plateforme ODR: ec.europa.eu/consumers/odr</p>
+
+    <h3>10. Contact</h3>
+    <p>SafePoland — Développeur indépendant<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- ES -->
+<div class="lang-content" data-lang="es">
+    <h2>Términos de Servicio</h2>
+
+    <h3>1. Aceptación de los términos</h3>
+    <p>Al descargar o iniciar SafePoland, aceptas estos Términos en su totalidad. Si no los aceptas, elimina la aplicación.</p>
+
+    <h3>2. Sobre la aplicación</h3>
+    <p>SafePoland es una aplicación iOS gratuita de un desarrollador independiente que proporciona información de preparación civil, instrucciones de primeros auxilios y números de emergencia para Polonia.</p>
+
+    <h3>3. Aviso de seguridad importante</h3>
+    <div class="warning">SOLO CON FINES INFORMATIVOS</div>
+    <p>Todo el contenido es solo informativo. No constituye asesoramiento médico.</p>
+    <p><strong>En cualquier emergencia — llama al 112 inmediatamente.</strong></p>
+
+    <h3>4. Exactitud de la información</h3>
+    <p>El contenido era preciso en la fecha de publicación. Los números de emergencia y procedimientos pueden cambiar. Verifica siempre la información crítica en fuentes gubernamentales oficiales.</p>
+
+    <h3>5. Propiedad intelectual</h3>
+    <p>Todo el contenido es propiedad intelectual del Desarrollador. El contenido de primeros auxilios se basa en la Guía de Seguridad del gobierno polaco.</p>
+
+    <h3>6. Limitación de responsabilidad</h3>
+    <p>En la máxima medida permitida por la ley, el Desarrollador no es responsable de daños resultantes del uso de la aplicación.</p>
+
+    <h3>7. Apple como tercero beneficiario</h3>
+    <p>Tú y el Desarrollador reconocéis que Apple Inc. es un tercero beneficiario de estos Términos y tiene derecho a hacerlos cumplir.</p>
+
+    <h3>8. Soporte</h3>
+    <p>El Desarrollador es el único responsable del soporte. Apple no tiene obligación de proporcionar soporte. Contacto: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>9. Ley aplicable</h3>
+    <p>Estos Términos se rigen por la ley polaca y el DSA (Reglamento UE 2022/2065). Plataforma ODR: ec.europa.eu/consumers/odr</p>
+
+    <h3>10. Contacto</h3>
+    <p>SafePoland — Desarrollador independiente<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+<!-- UK -->
+<div class="lang-content" data-lang="uk">
+    <h2>Умови Використання</h2>
+
+    <h3>1. Прийняття умов</h3>
+    <p>Завантажуючи або запускаючи SafePoland, ви повністю приймаєте ці Умови. Якщо ні — видаліть застосунок.</p>
+
+    <h3>2. Про застосунок</h3>
+    <p>SafePoland — безкоштовний застосунок для iOS від незалежного розробника, що надає інформацію з цивільної готовності, інструкції з першої допомоги та номери екстрених служб Польщі.</p>
+
+    <h3>3. Важливе застереження щодо безпеки</h3>
+    <div class="warning">ЛИШЕ ДЛЯ ІНФОРМАЦІЙНИХ ЦІЛЕЙ</div>
+    <p>Весь вміст є лише інформаційним і не є медичною порадою.</p>
+    <p><strong>У будь-якій надзвичайній ситуації — негайно телефонуйте 112.</strong></p>
+
+    <h3>4. Точність інформації</h3>
+    <p>Вміст був актуальним на дату публікації. Номери екстреної допомоги та процедури можуть змінюватися. Завжди перевіряйте критичну інформацію в офіційних державних джерелах.</p>
+
+    <h3>5. Інтелектуальна власність</h3>
+    <p>Весь вміст є інтелектуальною власністю Розробника. Вміст першої допомоги базується на Посібнику з безпеки польського уряду.</p>
+
+    <h3>6. Обмеження відповідальності</h3>
+    <p>У максимальній мірі, дозволеній законодавством, Розробник не несе відповідальності за шкоду, що виникла внаслідок використання застосунку.</p>
+
+    <h3>7. Apple як третя сторона-бенефіціар</h3>
+    <p>Ви та Розробник визнаєте, що Apple Inc. є третьою стороною-бенефіціаром цих Умов і має право їх виконувати.</p>
+
+    <h3>8. Підтримка</h3>
+    <p>Розробник несе виключну відповідальність за підтримку застосунку. Apple не зобов'язана надавати підтримку. Контакт: <strong>markockidev@icloud.com</strong></p>
+
+    <h3>9. Застосовне право</h3>
+    <p>Ці Умови регулюються польським законодавством та DSA (Регламент ЄС 2022/2065). Платформа ODR: ec.europa.eu/consumers/odr</p>
+
+    <h3>10. Контакт</h3>
+    <p>SafePoland — Незалежний розробник<br>
+    Email: <strong>markockidev@icloud.com</strong></p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 SafePoland. All rights reserved.</p>
+</footer>
+
+<script>
+function switchLang(lang) {
+    document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim() === {
+            en: 'English', pl: 'Polski', fr: 'Français', es: 'Español', uk: 'Українська'
+        }[lang]);
+    });
+}
+</script>
+
+</body>
+</html>
